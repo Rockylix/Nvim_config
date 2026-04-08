@@ -53,6 +53,7 @@ return {
       },
     },
     -- change some options
+    -- sdsdklldlk sdsd dssdsdsdsdaklhlk
     opts = {
       defaults = {
         layout_strategy = "horizontal",
